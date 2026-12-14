@@ -2,7 +2,7 @@
 
 Kho lưu trữ và tuyển chọn các dự án **AI Video Production**, **Agentic Coding**, **OCR / RAG** và **Browser Automation** của team **LucentDinh**.
 
-> Đang quản lý **97 public repositories** được phân loại theo **8 nhóm lĩnh vực** (`group`), **4 cấp độ ưu tiên** (`tier`) và **3 trạng thái nguồn** (`ownership`).
+> Đang quản lý **101 public repositories** được phân loại theo **8 nhóm lĩnh vực** (`group`), **4 cấp độ ưu tiên** (`tier`) và **3 trạng thái nguồn** (`ownership`).
 
 ```mermaid
 flowchart LR
@@ -26,7 +26,7 @@ flowchart LR
 | `ocr-rag-knowledge` | OCR, Document AI, RAG & Tri Thức | 14 | [Property](https://github.com/orgs/LucentDinh/repositories?q=props.group%3Aocr-rag-knowledge) · [Topic](https://github.com/orgs/LucentDinh/repositories?q=topic%3Aocr-rag-knowledge) |
 | `browser-automation` | Browser, Scraping, Download & Tiện Ích | 15 | [Property](https://github.com/orgs/LucentDinh/repositories?q=props.group%3Abrowser-automation) · [Topic](https://github.com/orgs/LucentDinh/repositories?q=topic%3Abrowser-automation) |
 | `domain-security` | Bảo Mật, HealthTech, FinTech & Khác | 6 | [Property](https://github.com/orgs/LucentDinh/repositories?q=props.group%3Adomain-security) · [Topic](https://github.com/orgs/LucentDinh/repositories?q=topic%3Adomain-security) |
-| `other` | Chưa gắn nhóm | 1 | [Repositories](https://github.com/orgs/LucentDinh/repositories) |
+| `other` | Chưa gắn nhóm | 5 | [Repositories](https://github.com/orgs/LucentDinh/repositories) |
 
 **Lọc theo mức độ ưu tiên (`props.tier`) & nguồn (`props.ownership`):**
 - **Tier:** [Core (`core`)](https://github.com/orgs/LucentDinh/repositories?q=props.tier%3Acore) · [Đang phát triển (`active-dev`)](https://github.com/orgs/LucentDinh/repositories?q=props.tier%3Aactive-dev) · [Agent Skills (`skill-pack`)](https://github.com/orgs/LucentDinh/repositories?q=props.tier%3Askill-pack) · [Tham khảo (`watchlist`)](https://github.com/orgs/LucentDinh/repositories?q=props.tier%3Awatchlist)
@@ -230,12 +230,16 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>Chưa phân nhóm</strong> (<code>other</code> — 1 repos)</summary>
+<summary><strong>Chưa phân nhóm</strong> (<code>other</code> — 5 repos)</summary>
 
 > Lọc nhanh: [props.group:other](https://github.com/orgs/LucentDinh/repositories?q=props.group%3Aother) · [topic:other](https://github.com/orgs/LucentDinh/repositories?q=topic%3Aother)
 
 | Repository | Ngôn ngữ | Mô tả |
 | :--- | :-: | :--- |
+| [cinematic-skill](https://github.com/LucentDinh/cinematic-skill) | `-` | Agent skill for narrated cinematic films built entirely from code. |
+| [Game-Anything](https://github.com/LucentDinh/Game-Anything) | `-` | Game-Anything: Play Games. Learn Anything |
 | [jumpcutter](https://github.com/LucentDinh/jumpcutter) | `-` | Automatically edits vidx. Explanation here: https://www.youtube.com/watch?v=DQ8orIurGxw |
+| [make-the-film](https://github.com/LucentDinh/make-the-film) | `-` | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief |
+| [ohmygame](https://github.com/LucentDinh/ohmygame) | `-` | The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in... |
 
 </details>
